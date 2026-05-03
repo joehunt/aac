@@ -1,0 +1,41 @@
+NOTICE
+
+This project includes attribution and licensing information for third-party
+content used in the application.
+
+------------------------------------------------------------------------------
+
+WordPower 60 Basic SS — vocabulary layout inspiration
+
+The vocabulary structure (folder hierarchy, follow-on pages, color coding) is
+modeled on WordPower 60 Basic SS by Nancy Inman, M.A.T., CCC-SLP. WordPower is
+a trademark of Inman Innovations. This project is an independent, unaffiliated
+re-implementation; original WordPower assets are not redistributed.
+
+------------------------------------------------------------------------------
+
+ARASAAC pictograms (referenced for future support)
+
+Symbol pictograms — when sourced from ARASAAC (https://arasaac.org/) — are
+licensed under CC BY-NC-SA 4.0. Author: Sergio Palao. ARASAAC pictograms may
+not be used for commercial purposes without permission.
+
+This repository does not currently bundle ARASAAC pictograms. The
+`AacSymbol.imageUri` field in `src/types.ts` is reserved for future support.
+
+------------------------------------------------------------------------------
+
+Brand letter-marks
+
+Brand identity badges in `src/data/brandIcons.tsx` (Netflix, McDonald's, Coke,
+etc.) render letter-glyphs in brand colors. The brand names and colors are
+trademarks of their respective owners. They appear here solely to identify
+those products in an educational / communication context (nominative fair use).
+No brand logos are reproduced.
+
+------------------------------------------------------------------------------
+
+Emoji
+
+Emoji glyphs are rendered by the user's operating system (Apple, Google, MS,
+etc.) and are not bundled with this project.

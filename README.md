@@ -6,6 +6,8 @@ The user always chooses what is spoken. The AI never composes; it proposes.
 
 > **Status:** Phase 0 prototype. Functional end-to-end with or without an Anthropic API key (deterministic offline stub fallback). Designed in collaboration with a real AAC user (school-age, primary persona).
 
+![Home page — WordPower 60 layout with predict strip and category folders](docs/screenshots/desktop-01-home.png)
+
 ---
 
 ## Why this exists
@@ -76,6 +78,15 @@ src/
     └── useLongPress.ts           Touch-friendly press-and-hold detection
 ```
 
+## Screenshots
+
+|                                                                                                                                                                                                                                                                          |                                                                                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Tap a verb → context page**<br/>Tapping `eat` inserts the word and opens a context-relevant grid of foods, meals, drinks. The standard verb-frame stays on the left so you can keep composing.<br/>![Eat follow-on page](docs/screenshots/desktop-02-eat-followon.png) | **Type to search vocabulary**<br/>Just start typing in the sentence bar — the predict strip becomes a live vocabulary search. Press Space to commit even out-of-vocab words.<br/>![Search-driven prediction](docs/screenshots/desktop-05-search.png) |
+| **Tap a word to modify it**<br/>Big tap targets, in-place morphology (-ing / -ed / -s / -er / -est / -ly) with previews. Speak and Remove are always available.<br/>![Word-tap morph popup](docs/screenshots/desktop-04-morph-popup.png)                                 | **Phone-friendly layout**<br/>The 10-column grid scrolls horizontally below 440px to preserve motor-memory order; everything else collapses for one-handed use.<br/><img src="docs/screenshots/phone-01-home.png" width="240" alt="Phone home"/>     |
+
+> Generate fresh screenshots locally with `npm run screenshots` (requires the dev server running and a system Chrome at `/usr/bin/google-chrome` or `CHROME_BIN`).
+
 ## Demo flow (5 minutes)
 
 1. **Switch to WordPower 60.** Open Settings → Vocabulary configuration → "WordPower 60 (Talmage's talker)".
@@ -127,4 +138,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md). PRs are welcome; please open an issue 
 
 ## License
 
-MIT — see [LICENSE](./LICENSE). Brand marks remain trademarks of their respective owners.
+MIT — see [LICENSE](./LICENSE). Third-party attributions (WordPower trademark, ARASAAC pictograms, brand letter-marks) live in [NOTICE](./NOTICE).
